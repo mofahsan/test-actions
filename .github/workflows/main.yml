@@ -19,7 +19,9 @@ jobs:
         id: generate
         run: |
           VERSION="v1.2.$RANDOM"
-          echo "version=$VERSION" >> $GITHUB_OUTPUT
+          # echo "version=$VERSION" >> $GITHUB_OUTPUT
+          echo "version=This is Ahsan" >> $GITHUB_OUTPUT
+          
 
   deploy:
     name: Job 2 - Consume value
